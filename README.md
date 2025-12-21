@@ -1,6 +1,6 @@
 # Interview-Prep-2026
 
-**Devops:**
+**1.Devops project:**
 ```
 1.Git
 2.Maven
@@ -18,4 +18,9 @@
 Ref:
 1.DevOps Project 1 - CI/CD with Git Jenkins Ansible Kubernetes
 2.DevOps Project Workshop | DevOps Project - 2
+
+2.AWS serverless
+
+3.Devsecops
+
 ```
